@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSS Slide Animation</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <h1>CSS Slide Animation</h1>
+  <section class="showcase">
+    <article class="demo-card">
+      <div class="preview"><button class="slide-btn slide-lr">Left → Right</button></div>
+      <pre><code>.slide-lr::before {
+  width: 0%;
+  left: 0;
+}
+.slide-lr:hover::before {
+  width: 100%;
+}</code></pre>
+    </article>
+    <article class="demo-card">
+      <div class="preview"><button class="slide-btn slide-rl">Right → Left</button></div>
+      <pre><code>.slide-rl::before {
+  width: 0%;
+  right: 0;
+}
+.slide-rl:hover::before {
+  width: 100%;
+}</code></pre>
+    </article>
+    <article class="demo-card">
+      <div class="preview"><button class="slide-btn slide-tb">Top → Bottom</button></div>
+      <pre><code>.slide-tb::before {
+  height: 0%;
+  top: 0;
+}
+.slide-tb:hover::before {
+  height: 100%;
+}</code></pre>
+    </article>
+    <article class="demo-card">
+      <div class="preview"><button class="slide-btn slide-bt">Bottom → Top</button></div>
+      <pre><code>.slide-bt::before {
+  height: 0%;
+  bottom: 0;
+}
+.slide-bt:hover::before {
+  height: 100%;
+}</code></pre>
+    </article>
+    <article class="demo-card">
+      <div class="preview"><button class="slide-btn slide-scale">Scale Slide</button></div>
+      <pre><code>.slide-scale::before {
+  transform: scaleX(0);
+}
+.slide-scale:hover::before {
+  transform: scaleX(1);
+}</code></pre>
+    </article>
+    <article class="demo-card">
+      <div class="preview"><button class="slide-btn slide-diagonal">Diagonal Slide</button></div>
+      <pre><code>.slide-diagonal::before {
+  left: -120%;
+}
+.slide-diagonal:hover::before {
+  left: 120%;
+}</code></pre>
+    </article>
+  </section>
+  <p class="note">Hover or tap each button to preview the transition.</p>
+  <div class="actions"><button id="replay">↻ Replay all</button><button id="copyAll">Copy all CSS</button></div>
+</main>
+<script src="script.js"></script>
+</body></html>
